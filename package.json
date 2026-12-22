@@ -104,7 +104,7 @@
     "clay-log": "^1.6.0",
     "clayutils": "^4.0.0",
     "css-loader": "^5.2.4",
-    "cssnano": "^5.1.15",
+    "cssnano": "^10.2.0",
     "date-fns": "^2.17.0",
     "dependency-tree": "^8.0.0",
     "detective-postcss": "^4.0.0",
